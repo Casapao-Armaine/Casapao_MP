@@ -1,0 +1,21 @@
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\bin\Debug\net8.0-windows\Midterm_Casapao, Armaine.exe
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\bin\Debug\net8.0-windows\Midterm_Casapao, Armaine.deps.json
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\bin\Debug\net8.0-windows\Midterm_Casapao, Armaine.runtimeconfig.json
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\bin\Debug\net8.0-windows\Midterm_Casapao, Armaine.dll
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\bin\Debug\net8.0-windows\Midterm_Casapao, Armaine.pdb
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine_MarkupCompile.cache
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine_MarkupCompile.lref
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.g.resources
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.AssemblyInfoInputs.cache
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.AssemblyInfo.cs
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.csproj.CoreCompileInputs.cache
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.dll
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\refint\Midterm_Casapao, Armaine.dll
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.pdb
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.genruntimeconfig.cache
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\ref\Midterm_Casapao, Armaine.dll
+C:\Users\ARMAINE\Midterm_Casapao, Armaine\Midterm_Casapao, Armaine\obj\Debug\net8.0-windows\Midterm_Casapao, Armaine.sourcelink.json
